@@ -1,6 +1,5 @@
 <script setup lang="ts">
 
-// Accept name and color as props
 const props = defineProps<{ name: string; color: string }>();
 
 </script>

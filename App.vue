@@ -35,7 +35,6 @@ async function getjoke(): Promise<string> {
   if (!response.ok) {
     throw new Error(`HTTP error! status: ${response.status}`);
   }
-  // Response is plain text; use response.text() instead of response.json()
   const text = await response.text();
   return text;
 }
